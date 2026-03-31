@@ -1,0 +1,6 @@
+{
+  "rooms": [
+    { "type": "Standard", "available": 5, "price": 120 },
+    { "type": "Deluxe", "available": 2, "price": 180 }
+  ]
+}
